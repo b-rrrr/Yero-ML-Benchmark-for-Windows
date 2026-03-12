@@ -1,0 +1,41 @@
+# Windows-friendly dependencies for yero-ml-benchmark.
+# Install PyTorch separately first, then install this file.
+#
+# CUDA 12.6 example:
+#   pip install --index-url https://download.pytorch.org/whl/cu126 torch torchvision torchaudio
+#
+# CPU-only example:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision torchaudio
+#
+# Then:
+#   pip install -r requirements.windows.txt
+
+contourpy==1.3.1
+customtkinter==5.2.2
+cycler==0.12.1
+darkdetect==0.8.0
+filelock==3.13.1
+fonttools==4.56.0
+fsspec==2024.6.1
+ijson==3.3.0
+Jinja2==3.1.4
+kiwisolver==1.4.8
+MarkupSafe==2.1.5
+matplotlib==3.10.1
+mpmath==1.3.0
+networkx==3.3
+numpy==2.1.2
+nvidia-ml-py==12.570.86
+orjson==3.10.15
+packaging==24.2
+pandas==2.2.3
+pillow==11.0.0
+pynvml==12.0.0
+pyparsing==3.2.1
+python-dateutil==2.9.0.post0
+pytz==2025.1
+setuptools==70.2.0
+six==1.17.0
+sympy==1.13.1
+typing_extensions==4.12.2
+tzdata==2025.1

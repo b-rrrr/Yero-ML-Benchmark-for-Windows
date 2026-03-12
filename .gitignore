@@ -1,0 +1,26 @@
+/data/
+/model_weights/
+/_TestFile.py
+/benchmarked/
+/benchmark_results/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dataset folder
+data_processing/
